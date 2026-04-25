@@ -1,0 +1,47 @@
+timestamp,brand,creator_name,platform,profile_link,email,email_status,dm_username,dm_status,fit_score
+2026-04-23T11:13:17.609834,Test Brand,IndianCreator_beauty_t,YouTube,https://youtube.com/@indiancreator_beauty_t,,dry_run,,dry_run,71.8
+2026-04-23T11:13:17.612259,Test Brand,Indian Creator,Instagram,https://instagram.com/indian_creator_beauty_tip,creator.india@gmail.com,dry_run,indian_creator_beauty_tip,dry_run,60.0
+2026-04-23T11:16:02.414656,Indian Minimalist,IndianLifestyleVlogs,YouTube,https://youtube.com/@indianlifestylevlogs,,dry_run,,dry_run,52.7
+2026-04-23T11:16:02.415362,Indian Minimalist,IndianCreator_sustaina,YouTube,https://youtube.com/@indiancreator_sustaina,,dry_run,,dry_run,44.6
+2026-04-23T11:16:02.418708,Indian Minimalist,IndianCreator_work_fro,YouTube,https://youtube.com/@indiancreator_work_fro,,dry_run,,dry_run,43.6
+2026-04-23T11:16:02.420177,Indian Minimalist,IndianCreator_minimali,YouTube,https://youtube.com/@indiancreator_minimali,,dry_run,,dry_run,39.3
+2026-04-23T11:16:02.422440,Indian Minimalist,Indian Creator,Instagram,https://instagram.com/indian_creator_indian_lif,creator.india@gmail.com,dry_run,indian_creator_indian_lif,dry_run,33.1
+2026-04-23T11:23:02.328559,Test Brand,Indian Creator,Instagram,https://instagram.com/indian_creator_beauty_tip,creator.india@gmail.com,dry_run,indian_creator_beauty_tip,dry_run,64.2
+2026-04-23T11:24:06.567010,ClearTax,Ankit Gupta,Instagram,https://instagram.com/financewithankit,ankit.finance.creator@gmail.com,dry_run,financewithankit,dry_run,78.5
+2026-04-23T11:24:06.567702,ClearTax,Meera Joshi,Instagram,https://instagram.com/budget_diaries_in,meera.budget@gmail.com,dry_run,budget_diaries_in,dry_run,76.1
+2026-04-23T11:25:50.191316,ClearTax,Ankit Gupta,Instagram,https://instagram.com/financewithankit,ankit.finance.creator@gmail.com,dry_run,financewithankit,dry_run,78.5
+2026-04-23T11:25:50.192126,ClearTax,Meera Joshi,Instagram,https://instagram.com/budget_diaries_in,meera.budget@gmail.com,dry_run,budget_diaries_in,dry_run,76.1
+2026-04-23T11:27:12.847097,ClearTax,Ankit Gupta,Instagram,https://instagram.com/financewithankit,ankit.finance.creator@gmail.com,dry_run,financewithankit,dry_run,78.5
+2026-04-23T11:27:12.847843,ClearTax,Meera Joshi,Instagram,https://instagram.com/budget_diaries_in,meera.budget@gmail.com,dry_run,budget_diaries_in,dry_run,76.1
+2026-04-23T11:30:43.683347,ClearTax,Ankit Gupta,Instagram,https://instagram.com/financewithankit,ankit.finance.creator@gmail.com,dry_run,financewithankit,dry_run,78.5
+2026-04-23T11:30:43.684423,ClearTax,Meera Joshi,Instagram,https://instagram.com/budget_diaries_in,meera.budget@gmail.com,dry_run,budget_diaries_in,dry_run,76.1
+2026-04-23T11:31:10.763901,ClearTax,Ankit Gupta,Instagram,https://instagram.com/financewithankit,ankit.finance.creator@gmail.com,dry_run,financewithankit,dry_run,78.5
+2026-04-23T11:31:10.765013,ClearTax,Meera Joshi,Instagram,https://instagram.com/budget_diaries_in,meera.budget@gmail.com,dry_run,budget_diaries_in,dry_run,76.1
+2026-04-23T11:33:21.643131,ClearTax,Ankit Gupta,Instagram,https://instagram.com/financewithankit,ankit.finance.creator@gmail.com,dry_run,financewithankit,dry_run,78.5
+2026-04-23T11:33:21.644980,ClearTax,Meera Joshi,Instagram,https://instagram.com/budget_diaries_in,meera.budget@gmail.com,dry_run,budget_diaries_in,dry_run,76.1
+2026-04-23T11:39:38.315451,ClearTax,FinanceWithSanjay,YouTube,https://youtube.com/@financewithsanjay,,dry_run,,dry_run,84.5
+2026-04-23T11:39:38.316673,ClearTax,Ankit Gupta,Instagram,https://instagram.com/financewithankit,ankit.finance.creator@gmail.com,dry_run,financewithankit,dry_run,78.5
+2026-04-23T11:39:38.319051,ClearTax,Meera Joshi,Instagram,https://instagram.com/budget_diaries_in,meera.budget@gmail.com,dry_run,budget_diaries_in,dry_run,76.1
+2026-04-23T11:39:38.320245,ClearTax,BudgetBharatiya,YouTube,https://youtube.com/@budgetbharatiya,,dry_run,,dry_run,70.6
+2026-04-23T11:42:13.368576,ClearTax,FinanceWithSanjay,YouTube,https://youtube.com/@financewithsanjay,,dry_run,,dry_run,83.3
+2026-04-23T11:42:13.369797,ClearTax,Ankit Gupta,Instagram,https://instagram.com/financewithankit,ankit.finance.creator@gmail.com,dry_run,financewithankit,dry_run,78.5
+2026-04-23T11:42:13.370747,ClearTax,BudgetBharatiya,YouTube,https://youtube.com/@budgetbharatiya,,dry_run,,dry_run,78.3
+2026-04-23T11:42:13.372293,ClearTax,Meera Joshi,Instagram,https://instagram.com/budget_diaries_in,meera.budget@gmail.com,dry_run,budget_diaries_in,dry_run,76.1
+2026-04-23T11:43:04.803059,MoneyWise,Ankit Gupta,Instagram,https://instagram.com/financewithankit,ankit.finance.creator@gmail.com,dry_run,financewithankit,dry_run,78.5
+2026-04-23T11:43:04.803768,MoneyWise,Meera Joshi,Instagram,https://instagram.com/budget_diaries_in,meera.budget@gmail.com,dry_run,budget_diaries_in,dry_run,76.1
+2026-04-23T11:43:04.804392,MoneyWise,IndianCreator_Finance_,YouTube,https://youtube.com/@indiancreator_finance_,,dry_run,,dry_run,67.5
+2026-04-23T11:44:38.932020,TestBrand,IndianCreator_T-Series,YouTube,https://youtube.com/@indiancreator_t-series,,dry_run,,dry_run,41.3
+2026-04-23T11:44:38.932825,TestBrand,Indian Creator,Instagram,https://instagram.com/indian_creator_t-series,creator.india@gmail.com,dry_run,indian_creator_t-series,dry_run,33.6
+2026-04-23T11:45:25.166937,Test,IndianCreator_CarryMin,YouTube,https://youtube.com/@indiancreator_carrymin,,dry_run,,dry_run,79.6
+2026-04-23T11:45:25.167896,Test,Indian Creator,Instagram,https://instagram.com/indian_creator_carryminat,creator.india@gmail.com,dry_run,indian_creator_carryminat,dry_run,72.7
+2026-04-23T11:47:29.880747,Test,Indian Creator,Instagram,https://instagram.com/indian_creator_carryminat,creator.india@gmail.com,dry_run,indian_creator_carryminat,dry_run,73.5
+2026-04-23T11:49:58.588644,Test,IndianCreator_CarryMin,YouTube,https://youtube.com/@indiancreator_carrymin,,dry_run,,dry_run,75.0
+2026-04-23T11:49:58.589950,Test,Indian Creator,Instagram,https://instagram.com/indian_creator_carryminat,creator.india@gmail.com,dry_run,indian_creator_carryminat,dry_run,64.8
+2026-04-23T12:00:29.359015,FitnessApp,IndianCreator_fit_tube,YouTube,https://youtube.com/@indiancreator_fit_tube,,dry_run,,dry_run,64.5
+2026-04-23T12:00:29.360250,FitnessApp,Indian Creator,Instagram,https://instagram.com/indian_creator_fit_tuber,creator.india@gmail.com,dry_run,indian_creator_fit_tuber,dry_run,54.1
+2026-04-23T12:17:16.880739,FitnessApp,Indian Creator,Instagram,https://instagram.com/indian_creator_fit_tuber,creator.india@gmail.com,dry_run,indian_creator_fit_tuber,dry_run,54.0
+2026-04-23T12:19:29.929618,FitnessApp,Fit Tuber Hindi,YouTube,https://youtube.com/channel/UCDWVNwQce16D16tPc5NBYlQ,hellofittuber@gmail.com,dry_run,,dry_run,65.0
+2026-04-23T12:19:29.931284,FitnessApp,Dr.Fittube Telugu traveller,YouTube,https://youtube.com/channel/UCQzb0kMq-iGsdNpoHmfEbeg,drshekshek@gmail.com,dry_run,,dry_run,61.8
+2026-04-23T12:19:29.931896,FitnessApp,Fit Tuber,YouTube,https://youtube.com/channel/UCYC6Vcczj8v-Y5OgpEJTFBw,hellofittuber@gmail.com,dry_run,,dry_run,61.7
+2026-04-23T12:19:29.932922,FitnessApp,Fit Tuber Telugu,YouTube,https://youtube.com/channel/UCT0o7kYX2gkU2OFoRW48p0Q,hellofittuber@gmail.com,dry_run,,dry_run,59.8
+2026-04-23T12:19:29.933542,FitnessApp,Indian Creator,Instagram,https://instagram.com/indian_creator_fit_tuber,creator.india@gmail.com,dry_run,indian_creator_fit_tuber,dry_run,56.4

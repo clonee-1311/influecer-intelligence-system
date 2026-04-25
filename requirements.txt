@@ -1,0 +1,23 @@
+# ── Core (zero-cost, no install needed — stdlib only for base pipeline) ────────
+# Python 3.8+ standard library covers: urllib, json, re, csv, smtplib, hashlib
+
+# ── Optional: LLM-powered outreach generation ─────────────────────────────────
+# Set ANTHROPIC_API_KEY or OPENAI_API_KEY in environment
+# anthropic>=0.20.0       # Claude API (preferred)
+# openai>=1.0.0           # OpenAI fallback
+
+# ── Optional: Instagram DM automation ─────────────────────────────────────────
+# instagrapi>=2.0.0       # pip install instagrapi
+
+# ── Optional: Enhanced email sending ──────────────────────────────────────────
+# (Gmail SMTP uses stdlib smtplib — no install needed)
+# sendgrid>=6.0.0         # SendGrid free tier (100/day)
+# sib-api-v3-sdk>=7.0.0  # Brevo (formerly Sendinblue) 300/day free
+
+# ── Development & testing ──────────────────────────────────────────────────────
+# No additional dependencies required for core pipeline
+# All discovery, filtering, enrichment, and outreach generation
+# runs on Python stdlib + environment variables only.
+
+# To install optional components:
+# pip install instagrapi anthropic openai
